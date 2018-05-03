@@ -1,1 +1,1 @@
-https://unioviedo-my.sharepoint.com/:w:/g/personal/uo251626_uniovi_es/EQM1Z_XPN2tHl49BUucIKTMBaX4tvE30nCO_OOKa7GClUw?e=iEJdzp
+https://unioviedo-my.sharepoint.com/:w:/r/personal/uo251185_uniovi_es/_layouts/15/Doc.aspx?sourcedoc=%7B5D8E38B4-66EB-4C19-A42E-BF4FF3B26217%7D&file=GestUsers.2017.ES_2017-2018-v.6(pendiente%20de%20revisi%C3%B3n).docx&action=default&mobileredirect=true
